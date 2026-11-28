@@ -165,3 +165,4 @@ PR과 문서(노션 등)에 넣는 그림 보관소. 공개 레포라 개인정�
 | jachwi-sunbae | [818](jachwi-sunbae/818) | 탭 이동 지도 시점 전후 GIF(데스크탑, 휴대폰) |
 | jachwi-sunbae | [820](jachwi-sunbae/820) | 리스트에 다녀온 뒤 지도 타일 전후 스크린샷 |
 | jachwi-sunbae | [821](jachwi-sunbae/821) | 홈 지도 바텀시트 가로 끌림, 접힌 시트, 현재 위치 이동 전후 |
+| jachwi-sunbae | [823](jachwi-sunbae/823) | 추천 동 보기 전후 스크린샷(휴대폰, 데스크탑, dev API) |
