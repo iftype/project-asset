@@ -170,3 +170,4 @@ PR과 문서(노션 등)에 넣는 그림 보관소. 공개 레포라 개인정�
 | jachwi-sunbae | [825](jachwi-sunbae/825) | 매물 상세 마커, 동 이름표 줌 전후 스크린샷 |
 | jachwi-sunbae | [830](jachwi-sunbae/830) | 고른 카드 로드뷰 스크린샷(휴대폰, 데스크탑 상세 펼침과 접힘) |
 | jachwi-sunbae | [831](jachwi-sunbae/831) | 동네 지도 매물 시트 뒤로가기, 휴대폰 랜딩 영상 위치 전후 |
+| jachwi-sunbae | [832](jachwi-sunbae/832) | 사용 가이드 튜토리얼 전후(휴대폰, 데스크탑) |
