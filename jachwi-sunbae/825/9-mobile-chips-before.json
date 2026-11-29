@@ -1,0 +1,167 @@
+[
+ {
+  "L": 9,
+  "level": 9,
+  "painted": 295,
+  "candidates": 0,
+  "visible": 0,
+  "domChips": 0,
+  "hiddenCount": 0,
+  "lostOnZoomIn": [],
+  "hiddenSample": []
+ },
+ {
+  "L": 8,
+  "level": 8,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 126,
+  "domChips": 126,
+  "hiddenCount": 167,
+  "lostOnZoomIn": [],
+  "hiddenSample": [
+   "서초4동←역삼1동",
+   "서초1동←서초2동",
+   "서초3동←서초2동",
+   "반포1동←역삼1동",
+   "역삼2동←역삼1동",
+   "삼성2동←논현1동"
+  ]
+ },
+ {
+  "L": 7.5,
+  "level": 7,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 222,
+  "domChips": 222,
+  "hiddenCount": 73,
+  "lostOnZoomIn": [
+   "대치2동(가림: 대치4동)",
+   "자양4동(가림: 성수2가1동)",
+   "서원동(가림: 청룡동)",
+   "일원1동(가림: 개포3동)",
+   "사당5동(가림: 사당3동)",
+   "신길7동(가림: 대방동)",
+   "아현동(가림: 공덕동)",
+   "당산1동(가림: 영등포동)",
+   "천연동(가림: 사직동)",
+   "중림동(가림: 회현동)"
+  ],
+  "hiddenSample": [
+   "서초1동←서초2동",
+   "역삼2동←역삼1동",
+   "도곡1동←서초2동",
+   "대치2동←대치4동",
+   "반포본동←반포2동",
+   "방배2동←방배3동"
+  ]
+ },
+ {
+  "L": 7,
+  "level": 7,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 222,
+  "domChips": 222,
+  "hiddenCount": 73,
+  "lostOnZoomIn": [],
+  "hiddenSample": [
+   "서초1동←서초2동",
+   "역삼2동←역삼1동",
+   "도곡1동←서초2동",
+   "대치2동←대치4동",
+   "반포본동←반포2동",
+   "방배2동←방배3동"
+  ]
+ },
+ {
+  "L": 6.5,
+  "level": 6,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 288,
+  "domChips": 288,
+  "hiddenCount": 7,
+  "lostOnZoomIn": [
+   "신길4동(가림: 신길7동)",
+   "창신3동(가림: 숭인1동)"
+  ],
+  "hiddenSample": [
+   "사당4동←사당1동",
+   "을지로동←광희동",
+   "신길4동←신길7동",
+   "아현동←공덕동",
+   "금호1가동←금호2·3가동",
+   "상도4동←상도3동"
+  ]
+ },
+ {
+  "L": 6,
+  "level": 6,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 288,
+  "domChips": 288,
+  "hiddenCount": 7,
+  "lostOnZoomIn": [],
+  "hiddenSample": [
+   "사당4동←사당1동",
+   "을지로동←광희동",
+   "신길4동←신길7동",
+   "아현동←공덕동",
+   "금호1가동←금호2·3가동",
+   "상도4동←상도3동"
+  ]
+ },
+ {
+  "L": 5.5,
+  "level": 5,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 293,
+  "domChips": 293,
+  "hiddenCount": 2,
+  "lostOnZoomIn": [],
+  "hiddenSample": [
+   "아현동←공덕동",
+   "금호1가동←금호2·3가동"
+  ]
+ },
+ {
+  "L": 5,
+  "level": 5,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 293,
+  "domChips": 293,
+  "hiddenCount": 2,
+  "lostOnZoomIn": [],
+  "hiddenSample": [
+   "아현동←공덕동",
+   "금호1가동←금호2·3가동"
+  ]
+ },
+ {
+  "L": 4.5,
+  "level": 4,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 295,
+  "domChips": 295,
+  "hiddenCount": 0,
+  "lostOnZoomIn": [],
+  "hiddenSample": []
+ },
+ {
+  "L": 4,
+  "level": 4,
+  "painted": 295,
+  "candidates": 295,
+  "visible": 295,
+  "domChips": 295,
+  "hiddenCount": 0,
+  "lostOnZoomIn": [],
+  "hiddenSample": []
+ }
+]
